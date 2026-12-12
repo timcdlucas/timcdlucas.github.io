@@ -1,6 +1,4 @@
-
-  
-  Some reflections after 600 hours of learning Spanish
+Some reflections after 600 hours of learning Spanish
 ================================================================================
   
   
